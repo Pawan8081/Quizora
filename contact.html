@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Quizora</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Q</span>
+        <span>quizora<span class="brand-dot">.</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation">☰</button>
+      <nav id="primaryNav" class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="quizzes.html">Explore quizzes</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a class="active" href="contact.html">Contact</a>
+        <a class="nav-cta" href="quizzes.html">Start learning ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container page-main">
+    <section class="page-intro">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h1>Have an idea?<br><span class="gradient-text">We'd love to hear it.</span></h1>
+      <p>This demo form shows HTML form design and JavaScript validation. It does not send messages to a server.</p>
+    </section>
+
+    <div class="contact-grid">
+      <section class="content-card">
+        <h2>Send feedback</h2>
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <label for="fullName">Full name</label>
+            <input id="fullName" name="fullName" type="text" minlength="2" required placeholder="Your name">
+          </div>
+          <div class="form-row">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com">
+          </div>
+          <div class="form-row">
+            <label for="topic">What is it about?</label>
+            <select id="topic" name="topic" required>
+              <option value="">Choose a topic</option>
+              <option>Quiz feedback</option>
+              <option>Website suggestion</option>
+              <option>Project question</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" rows="5" minlength="10" required placeholder="Tell us what you think (at least 10 characters)"></textarea>
+          </div>
+          <button class="button button-primary" type="submit">Validate message →</button>
+          <p id="formMessage" class="form-message" aria-live="polite"></p>
+          <p class="form-note">Demo only — your message is not sent or stored.</p>
+        </form>
+      </section>
+
+      <aside class="contact-aside">
+        <div class="contact-icon">✦</div>
+        <p class="eyebrow">PROJECT DETAILS</p>
+        <h2>Online Quiz Portal</h2>
+        <p><strong>SDG:</strong> 4 — Quality Education</p>
+        <p><strong>Website type:</strong> Static website</p>
+        <p><strong>Institution reference:</strong><br>Plot 19, 15, 14 Knowledge Park II, Greater Noida</p>
+        <a class="text-link" href="https://www.niet.co.in/" target="_blank" rel="noopener noreferrer">Visit NIET website ↗</a>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Q</span>
+        <span>quizora<span class="brand-dot">.</span></span>
+      </a>
+      <p>SDG 4 — Quality Education</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="quizzes.html">Quizzes</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Quizora · Educational demo</span>
+      <span>NIET, Greater Noida</span>
+    </div>
+  </footer>
+</body>
+</html>

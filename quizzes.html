@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Practice 60 topic-based questions in web design, JavaScript, Python, computer basics, science and general knowledge.">
+  <title>Explore Quizzes | Quizora</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header Section -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Q</span>
+        <span>quizora<span class="brand-dot">.</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation">☰</button>
+      <nav id="primaryNav" class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a class="active" href="quizzes.html">Explore quizzes</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-cta" href="#quizArea">Start learning <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main id="main" class="container page-main">
+    
+    <!-- Page Intro Section -->
+    <section class="page-intro quiz-intro">
+      <div class="pill">
+        <span class="live-dot"></span> YOUR NEXT CHALLENGE AWAITS
+      </div>
+      <h1>Pick a topic.<br><span class="gradient-text">Prove what you know.</span></h1>
+      <p>Six subjects. Ten questions each. Choose your topic, answer at your own pace, and get your score instantly.</p>
+      <div class="quiz-stats">
+        <div>
+          <b>06</b>
+          <span>Topics</span>
+        </div>
+        <div>
+          <b>60</b>
+          <span>Questions</span>
+        </div>
+        <div>
+          <b>∞</b>
+          <span>Practice again</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz Browser Section -->
+    <section class="quiz-browser" id="quizArea">
+      <div class="quiz-browser-head">
+        <div>
+          <p class="eyebrow">QUIZ LIBRARY</p>
+          <h2>Find your next challenge</h2>
+        </div>
+        <label class="search-box">
+          <span>⌕</span>
+          <input id="topicSearch" type="search" placeholder="Search a topic..." aria-label="Search quiz topics">
+        </label>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-row" id="filterRow" aria-label="Filter quiz topics">
+        <button class="filter-btn active" data-filter="all">All topics</button>
+        <button class="filter-btn" data-filter="web">Web design</button>
+        <button class="filter-btn" data-filter="coding">Coding</button>
+        <button class="filter-btn" data-filter="computer">Computer</button>
+        <button class="filter-btn" data-filter="science">Science</button>
+        <button class="filter-btn" data-filter="general">General knowledge</button>
+      </div>
+
+      <!-- Topic Grid & Dynamic Workspace -->
+      <div class="quiz-topic-grid" id="quizTopicGrid"></div>
+      <div id="quizWorkspace" class="quiz-workspace" hidden></div>
+    </section>
+
+    <!-- Learning Tip Section -->
+    <div class="quiz-help">
+      <span class="help-icon">✦</span>
+      <div>
+        <b>Learning tip</b>
+        <p>Try answering without searching for the answer. Your score is a guide to what you already know and what you can practise next.</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Q</span>
+        <span>quizora<span class="brand-dot">.</span></span>
+      </a>
+      <p>A student web-design project made for curious minds.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://www.niet.co.in/" target="_blank" rel="noopener noreferrer">NIET ↗</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Quizora · Educational demo</span>
+      <span>SDG 4 — Quality Education · NIET, Greater Noida</span>
+    </div>
+  </footer>
+</body>
+</html>

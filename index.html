@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Quizora is a modern online quiz portal for practice, learning and self-assessment.">
+  <title>Quizora — Learn by Challenging Yourself</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Q</span>
+        <span>quizora<span class="brand-dot">.</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation">☰</button>
+      <nav id="primaryNav" class="nav-links" aria-label="Main navigation">
+        <a class="active" href="index.html">Home</a>
+        <a href="quizzes.html">Explore quizzes</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-cta" href="quizzes.html">Start learning <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-glow glow-one"></div>
+      <div class="hero-glow glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill"><span class="live-dot"></span> YOUR DAILY DOSE OF KNOWLEDGE</div>
+          <h1>Make curiosity<br>your <span class="gradient-text">superpower.</span></h1>
+          <p class="hero-sub">Level up your knowledge with fun, bite-sized quizzes. Explore new topics, challenge yourself, and watch your confidence grow.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="quizzes.html">Explore all quizzes <span>→</span></a>
+            <a class="button button-ghost" href="#topics"><span class="play-icon">▶</span> Find your topic</a>
+          </div>
+          <div class="social-proof">
+            <div class="avatar-stack">
+              <span>A</span><span>R</span><span>S</span><span>+</span>
+            </div>
+            <div><strong>Learn at your own pace</strong><small>Practice · Improve · Repeat</small></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="hero-card">
+            <div class="hero-card-top"><span class="tiny-label">TODAY'S CHALLENGE</span><span class="sparkle">✦</span></div>
+            <div class="hero-emoji">🧠</div>
+            <h2>Brain power</h2>
+            <p>One question at a time.</p>
+            <div class="progress-label"><span>Weekly learning goal</span><b>70%</b></div>
+            <div class="progress-track"><span></span></div>
+            <div class="hero-card-bottom"><span class="mini-check">✓</span><span>You're doing great!</span><b>+120 XP</b></div>
+          </div>
+          <div class="float-chip chip-top">✦ Stay curious</div>
+          <div class="float-chip chip-bottom"><span>⚡</span> Quick quiz mode</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-inner">
+        <span>BUILT FOR CURIOUS MINDS</span>
+        <div><b>01</b> Learn something new</div>
+        <div><b>02</b> Test your knowledge</div>
+        <div><b>03</b> Track your progress</div>
+      </div>
+    </section>
+
+    <section class="section container" id="topics">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">PICK YOUR PATH</p>
+          <h2>What are you curious about?</h2>
+          <p>Explore topic-based quizzes designed to make learning feel less like work.</p>
+        </div>
+        <a class="text-link" href="quizzes.html">Browse all topics ↗</a>
+      </div>
+
+      <div class="topic-grid">
+        <a class="topic-tile tile-violet" href="quizzes.html#html">
+          <span class="tile-icon">⌘</span><span class="tile-count">10 QUESTIONS</span>
+          <h3>Web Design</h3><p>HTML, CSS &amp; the web</p><span class="tile-arrow">↗</span>
+        </a>
+        <a class="topic-tile tile-blue" href="quizzes.html#javascript">
+          <span class="tile-icon">JS</span><span class="tile-count">10 QUESTIONS</span>
+          <h3>JavaScript</h3><p>Logic, events &amp; functions</p><span class="tile-arrow">↗</span>
+        </a>
+        <a class="topic-tile tile-green" href="quizzes.html#python">
+          <span class="tile-icon">🐍</span><span class="tile-count">10 QUESTIONS</span>
+          <h3>Python</h3><p>Programming fundamentals</p><span class="tile-arrow">↗</span>
+        </a>
+        <a class="topic-tile tile-orange" href="quizzes.html#computer">
+          <span class="tile-icon">⌨</span><span class="tile-count">10 QUESTIONS</span>
+          <h3>Computer Basics</h3><p>Digital skills &amp; hardware</p><span class="tile-arrow">↗</span>
+        </a>
+        <a class="topic-tile tile-pink" href="quizzes.html#science">
+          <span class="tile-icon">⚗</span><span class="tile-count">10 QUESTIONS</span>
+          <h3>Science</h3><p>Discover how things work</p><span class="tile-arrow">↗</span>
+        </a>
+        <a class="topic-tile tile-yellow" href="quizzes.html#general">
+          <span class="tile-icon">✧</span><span class="tile-count">10 QUESTIONS</span>
+          <h3>General Knowledge</h3><p>World, culture &amp; facts</p><span class="tile-arrow">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="feature-section">
+      <div class="container feature-grid">
+        <div class="feature-visual">
+          <div class="score-window">
+            <div class="window-dots"><i></i><i></i><i></i><span>YOUR PROGRESS</span></div>
+            <div class="score-number">86<span>%</span></div>
+            <p>Knowledge score</p>
+            <div class="score-bars">
+              <span style="height:45%"></span><span style="height:63%"></span>
+              <span style="height:55%"></span><span style="height:80%"></span>
+              <span style="height:70%"></span><span style="height:94%"></span>
+              <span style="height:86%"></span>
+            </div>
+            <div class="score-foot"><span>Keep the streak alive</span><b>↗ Improving</b></div>
+          </div>
+          <div class="star-sticker">✦</div>
+        </div>
+
+        <div>
+          <p class="eyebrow">WHY QUIZORA?</p>
+          <h2>Learning that fits<br>your life.</h2>
+          <p class="feature-copy">No pressure, just progress. Practise in short sessions, get instant results, and revisit topics whenever you want.</p>
+          <div class="feature-list">
+            <div><span>✓</span><section><b>Instant feedback</b><p>See your score as soon as you submit.</p></section></div>
+            <div><span>✓</span><section><b>Topic-based learning</b><p>Choose the subject you want to improve.</p></section></div>
+            <div><span>✓</span><section><b>Works on mobile</b><p>Learn on your phone, tablet, or computer.</p></section></div>
+          </div>
+          <a class="button button-primary" href="quizzes.html">Take your first quiz →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sdg-banner">
+      <div class="container sdg-inner">
+        <div class="sdg-badge">4</div>
+        <div>
+          <p class="eyebrow">OUR PURPOSE · SDG 4</p>
+          <h2>Quality education, one question at a time.</h2>
+          <p>Quizora supports SDG 4 by demonstrating how accessible digital tools can encourage practice, self-assessment, and lifelong learning.</p>
+        </div>
+        <a class="button button-light" href="about.html">About this project ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Q</span><span>quizora<span class="brand-dot">.</span></span>
+      </a>
+      <p>A student web-design project made for curious minds.</p>
+      <div class="footer-links">
+        <a href="quizzes.html">Quizzes</a><a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a><a href="contact.html">Contact</a>
+        <a href="https://www.niet.co.in/" target="_blank" rel="noopener noreferrer">NIET ↗</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Quizora · Educational demo</span>
+      <span>SDG 4 — Quality Education · NIET, Greater Noida</span>
+    </div>
+  </footer>
+</body>
+</html>

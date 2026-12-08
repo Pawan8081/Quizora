@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Quizora learning and project image gallery">
+  <title>Gallery | Quizora</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header Section -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Q</span>
+        <span>quizora<span class="brand-dot">.</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation">☰</button>
+      <nav id="primaryNav" class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="quizzes.html">Explore quizzes</a>
+        <a href="about.html">About</a>
+        <a class="active" href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-cta" href="quizzes.html">Start learning ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main id="main" class="container page-main">
+    
+    <!-- Page Intro Section -->
+    <section class="page-intro">
+      <p class="eyebrow">VISUAL LEARNING</p>
+      <h1>Ideas become<br><span class="gradient-text">understanding.</span></h1>
+      <p>A responsive image gallery for learning themes and project presentation. Images use remote Unsplash source URLs and require an internet connection.</p>
+    </section>
+
+    <!-- Gallery Grid Section -->
+    <section class="gallery-grid" aria-label="Learning image gallery">
+      <figure class="gallery-card">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Learner working on a laptop" loading="lazy">
+        <figcaption>
+          <b>Digital learning</b>
+          <span>Technology makes learning accessible.</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-card">
+        <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=900&q=80" alt="Books arranged on a shelf" loading="lazy">
+        <figcaption>
+          <b>Knowledge library</b>
+          <span>Build a habit of exploring new ideas.</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-card">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80" alt="Students learning together in a classroom" loading="lazy">
+        <figcaption>
+          <b>Collaborative study</b>
+          <span>Learning grows through shared effort.</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-card">
+        <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80" alt="People collaborating around a laptop" loading="lazy">
+        <figcaption>
+          <b>Team projects</b>
+          <span>Plan, create, test and improve.</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-card">
+        <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=900&q=80" alt="Student writing notes while studying" loading="lazy">
+        <figcaption>
+          <b>Focused practice</b>
+          <span>Small practice sessions build confidence.</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-card">
+        <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=900&q=80" alt="Graduates celebrating academic achievement" loading="lazy">
+        <figcaption>
+          <b>Celebrate progress</b>
+          <span>Every completed quiz is a step forward.</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- Information Card Section -->
+    <section class="content-card" style="margin-top:28px">
+      <h2>Image credits and accessibility</h2>
+      <p>Images are loaded from Unsplash source URLs for demonstration. Keep descriptive alternative text, use images you have permission to publish, and download licensed assets locally for reliable production deployment.</p>
+    </section>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Q</span>
+        <span>quizora<span class="brand-dot">.</span></span>
+      </a>
+      <p>SDG 4 — Quality Education</p>
+      <div class="footer-links">
+        <a href="quizzes.html">Quizzes</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Quizora · Educational demo</span>
+      <span>NIET, Greater Noida</span>
+    </div>
+  </footer>
+</body>
+</html>
